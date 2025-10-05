@@ -1,14 +1,14 @@
-(1) AI used the 'Locked' splat as the 'presentation' of the chosen points and it's supposed to 'set the color' back afterwards - but doesn't . So if you go into the color settings the 'Locked Color' is set to RED.  It would be ideal  if there was a specific Outlier selection style/color etc
+(1) AI used the 'Locked' splat as the 'presentation' of the chosen points and it's supposed to 'set the color' back afterwards - but doesn't . So if you go into the color settings the 'Locked Color' is set to RED.  It would be ideal  if there was a specific Outlier selection style/color etc    OPEN
 
-(2) Simons comment about having a the 'filtered' splats just to be a selection is quite easy to do - as it actually 'passes' through that on the way to 'separate'.  So now with the extra room .. Its easy to fit.  When you do the SOR on a selection after the 'filtering' you can manually [Shift-A] to deselect & the filtered splats are still active - so it should work.
+(2) Simons comment about having a the 'filtered' splats just to be a selection is quite easy to do - as it actually 'passes' through that on the way to 'separate'.  So now with the extra room .. Its easy to fit.  When you do the SOR on a selection after the 'filtering' you can manually [Shift-A] to deselect & the filtered splats are still active - so it should work. == DONE
 
-(3) Looking through PointNuker the "cluster-based filtering (DBSCAN)"  may be worth a look.  I just provided Warp.Dev with the  PointNuker.py and a link to the Current build of MySuperSplat and explained that I wanted the SOR  & went from there.  It took about 15min to write the initial code & then 1.75 hours to debug/refine.
+(3) Looking through PointNuker the "cluster-based filtering (DBSCAN)"  may be worth a look.  I just provided Warp.Dev with the  PointNuker.py and a link to the Current build of MySuperSplat and explained that I wanted the SOR  & went from there.  It took about 15min to write the initial code & then 1.75 hours to debug/refine.   OPEN
 
-(4) on my slow computer - I have tried some code to 'prevent' the  'Page Unresponsive..' warning being displayed & getting the cursor to change to the 'processing' circle . It works 😎 but haven't put it up on the GitHub yet as I want to do some further testing.
+(4) on my slow computer - I have tried some code to 'prevent' the  'Page Unresponsive..' warning being displayed & getting the cursor to change to the 'processing' circle . It works 😎  ==> DONE
 
-(5) have chatted with Slimbuck about the speed - as its using CPU,  he said they are looking at porting Supersplat to WEBGPU in the future to use the GPU  &  in the meantime suggested use of the "data-processor.ts" file to perform some jobs using gpu shaders.  I tried it with the Ai but it actually took longer and the Ai explained it was to do with moving data CPU->GPU->CPU slows it down. 
+(5) have chatted with Slimbuck about the speed - as its using CPU,  he said they are looking at porting Supersplat to WEBGPU in the future to use the GPU  &  in the meantime suggested use of the "data-processor.ts" file to perform some jobs using gpu shaders.  I tried it with the Ai but it actually took longer and the Ai explained it was to do with moving data CPU->GPU->CPU slows it down.  ===> HOLD
 
 
-(6) fix the SOR Preview Panel information to make it easier to read/interpret
+(6) fix the SOR Preview Panel information to make it easier to read/interpret = DONE
 
-(7) - If nothing selected - 'set' to 'all splats'  and if points selected then  'set' to 'selection only'
+(7) - If nothing selected - 'set' to 'all splats'  and if points selected then  'set' to 'selection only'  =  DONE
