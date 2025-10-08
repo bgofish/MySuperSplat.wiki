@@ -5,7 +5,7 @@ _**Have a working version going through testing & looking good 👍**_
 
 (2) SOR: Simons comment about having a the 'filtered' splats just to be a selection is quite easy to do - as it actually 'passes' through that on the way to 'separate'.  So now with the extra room .. Its easy to fit.  When you do the SOR on a selection after the 'filtering' you can manually [Shift-A] to deselect & the filtered splats are still active - so it should work. ==DONE
 
-(3) SOR: Looking through PointNuker the "cluster-based filtering (DBSCAN)"  may be worth a look.  I just provided Warp.Dev with the  PointNuker.py and a link to the Current build of MySuperSplat and explained that I wanted the SOR  & went from there.  It took about 15min to write the initial code & then 1.75 hours to debug/refine.   KEEP ==OPEN  I tried and then gave it as it was just too slow in this environment. SOR works well so will just use that for now.
+(3) SOR: Looking through PointNuker the "cluster-based filtering (DBSCAN)"  may be worth a look.  I just provided Warp.Dev with the  PointNuker.py and a link to the Current build of MySuperSplat and explained that I wanted the SOR  & went from there.  It took about 15min to write the initial code & then 1.75 hours to debug/refine.   KEEP ==OPEN  I tried and then gave it away as it was just too slow in this environment. SOR works well so will just use that for now.
 
 (4) SOR: on my slow computer - I have tried some code to 'prevent' the  'Page Unresponsive..' warning being displayed & getting the cursor to change to the 'processing' circle . It works 😎  ==DONE  (but occasionally jumps up 😒) 
 
