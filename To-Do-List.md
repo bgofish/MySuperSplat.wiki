@@ -16,4 +16,4 @@ _**Have a working version going through testing & looking good 👍**_
 
 (7) SOR: If nothing selected - 'set' to 'all splats'  and if points selected then  'set' to 'selection only'  ==DONE
 
-(8) MEASUREMENT: Area Calculation (tricky one as there are two ways of doing areas: plan & face) ==WIP
+(8) MEASUREMENT: Area Calculation now available in latest version:  Uses multiple points to form a polygon & then you add breaklines to form independent surfaces. Each defined surface will report the planarity and the area - if Non-planarity is too high it will report the value & the rms error. Points can be adjusted and report exported to a TXT file ==DONE
