@@ -1,4 +1,4 @@
-(1) SOR: AI used the 'Locked' splat as the 'presentation' of the chosen points and it's supposed to 'set the color' back afterwards - but doesn't . There is now a specific Outlier selection style/color etc   == DONE  👍
+(1) SOR: Version 1 used the 'Locked' splat as the 'presentation' of the chosen points and it's supposed to 'set the color' back afterwards - but doesn't . There is now a specific Outlier selection style/color etc   == DONE  👍
 
 (1.1) Ability to lock splats before running the SOR means they participate in the calcs but wont be removed or separated.  When using separated - it does however mean that you have to be on the correct splat when 'unlocking' as while its called [Unlock All], it is only processing the current one. I used [Unlock All Splats]  & use Shift-U as the keyboard shortcut.  ==DONE 👍
 
