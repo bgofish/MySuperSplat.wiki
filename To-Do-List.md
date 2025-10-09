@@ -16,3 +16,5 @@
 (7) SOR: If nothing selected - 'set' to 'all splats'  and if points selected then  'set' to 'selection only'  ==DONE
 
 (8) MEASUREMENT: Area Calculation now available in latest version:  Uses multiple points to form a polygon & then you add breaklines to form independent surfaces. Each defined surface will report the planarity and the area - if Non-planarity is too high it will report the value & the rms error. Points can be adjusted and report exported to a TXT file ==DONE
+
+(9) Splatsize for animations & Video export ==WIP   "Working Version available on request"
