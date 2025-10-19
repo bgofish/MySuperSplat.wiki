@@ -22,4 +22,4 @@
 (9) Splatsize for animations & Video export ==DONE
 
 (10) VIS tools Added: Depth + x/y/z colouring  either greyscale or colours (custom colours are capable & a python creator is included) & can be added to timeline = DONE
-https://github.com/user-attachments/assets/70e843ce-0ef8-4c95-8ad4-884b5ec09a7a
+SAMPLE VIDEO EXPORT: https://github.com/user-attachments/assets/70e843ce-0ef8-4c95-8ad4-884b5ec09a7a
