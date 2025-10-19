@@ -17,4 +17,9 @@
 
 (8) MEASUREMENT: Area Calculation now available in latest version:  Uses multiple points to form a polygon & then you add breaklines to form independent surfaces. Each defined surface will report the planarity and the area - if Non-planarity is too high it will report the value & the rms error. Points can be adjusted and report exported to a TXT file ==DONE
 
-(9) Splatsize for animations & Video export ==WIP   "Working Version available on request"
+(8a) MEASUREMENT Distance now has SCALE capability by measure & providing the real length = DONE
+
+(9) Splatsize for animations & Video export ==DONE
+
+(10) VIS tools Added: Depth + x/y/z colouring  either greyscale or colours (custom colours are capable & a python creator is included) & can be added to timeline = DONE
+https://github.com/user-attachments/assets/70e843ce-0ef8-4c95-8ad4-884b5ec09a7a
