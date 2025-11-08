@@ -23,3 +23,7 @@
 
 (10) VIS tools Added: Depth + x/y/z colouring  either greyscale or colours (custom colours are capable & a python creator is included) & can be added to timeline = DONE
 SAMPLE VIDEO EXPORT: https://github.com/user-attachments/assets/70e843ce-0ef8-4c95-8ad4-884b5ec09a7a
+
+(11) added ability to export 3d Video in TOP/BOTTOM config tested with Oculus3/4XLink
+
+(12) Added ROLL to camera  so video can be exported with left/right ROLL
