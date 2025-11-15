@@ -27,3 +27,13 @@ SAMPLE VIDEO EXPORT: https://github.com/user-attachments/assets/70e843ce-0ef8-4c
 (11) added ability to export 3d Video in TOP/BOTTOM config tested with Oculus3/4XLink == DONE
 
 (12) Added ROLL to camera  so video can be exported with left/right ROLL  == DONE
+
+(13) Added 6 Face Cube Import to View Panel: all 6 files need to be in one folder with;
+        const suffixPatterns = {
+            posx: ['right', 'posx', 'px', 'pos-x', '+x'],
+            negx: ['left', 'negx', 'nx', 'neg-x', '-x'],
+            posy: ['top', 'up', 'posy', 'py', 'pos-y', '+y'],
+            negy: ['bottom', 'down', 'negy', 'ny', 'neg-y', '-y'],
+            posz: ['front', 'forward', 'posz', 'pz', 'pos-z', '+z'],
+            negz: ['back', 'backward', 'negz', 'nz', 'neg-z', '-z']
+        };
