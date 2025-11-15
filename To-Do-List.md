@@ -37,3 +37,4 @@ SAMPLE VIDEO EXPORT: https://github.com/user-attachments/assets/70e843ce-0ef8-4c
             posz: ['front', 'forward', 'posz', 'pz', 'pos-z', '+z'],
             negz: ['back', 'backward', 'negz', 'nz', 'neg-z', '-z']
         };
+https://jaxry.github.io/panorama-to-cubemap/
